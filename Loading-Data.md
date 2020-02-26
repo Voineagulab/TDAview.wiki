@@ -17,4 +17,10 @@ See https://cran.r-project.org/web/packages/TDAmapper/index.html for information
 
 ## Loading Mapper Object
 
-If further filter functions are required, tdaview accepts JSON serialised Mapper files. Using R's jsonlite library, run write_json(mapper_object, outfile_path, force=TRUE) and then navigate to this file in the Load tab.
+If further filter functions are required, tdaview accepts JSON serialised Mapper files. Inside R, run
+
+```R
+    library(jsonlite)
+    write_json(mapper_object, outfile_path, force=TRUE)
+```
+  and then navigate to this file in the Load tab.
