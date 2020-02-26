@@ -21,7 +21,7 @@ Nodes are colored by a pie chart describing the proportional representation of c
 The gradient picker behaves as a restricted multi-color chooser, where each step can be used to color an individual category. Note steps cannot be moved, added or removed.
 
 ### Technical Notes
-The node renderer is implemented in WebGL using ThreeJS and designed for pixel-perfect, anti-aliased pie charts at any zoom level with low-overhead color modification. As a result, colors are stored in a single 256 bit 1D texture, with nodes storing UV coordinates to this texture. As a result, changing the color is O(1) but changing the variable is O(n). Since linear filtering is used for sub-pixel accuracy, increasing the size of the texture is only important for gradients with a lot of stops. 
+The node renderer is implemented in WebGL using ThreeJS and designed for accurate, anti-aliased pie charts at any zoom level with low-overhead color modification. As a result, colors are stored in a single 256 bit 1D texture, with nodes storing UV coordinates to this texture. Hence, for time complexity, changing the color is O(1) but changing the variable is O(n). Since linear filtering is used for sub-pixel accuracy, increasing the size of the texture is only important for gradients with a lot of stops. 
 
 The number of categories for any given node is hardware-limited by the maximum attributes or maximum varyings available to the shader. The current approach is heavily dependant on branching and hence may be inefficient on old hardware - a separate shader could be written for continuous coloring for this reason.
 
