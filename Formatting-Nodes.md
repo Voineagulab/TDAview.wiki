@@ -1,3 +1,4 @@
+
 # Node Color
 Nodes may be coloured by a uniform value or continuous/categorical variables. The gradient picker behaviour depends on which option is selected. Furthermore, legends are generated to highlight the relationship between these colors and the data.
 
@@ -28,6 +29,16 @@ The number of categories for any given node is hardware-limited by the maximum a
 While the WebGL approach should support very large graphs on recent hardware, labels still utilise HTML and hence panning, zooming and dragging nodes typically requires a full style recalculation.
 
 # Node Size
+Node size is similarly normalized between a fixed minimum and maximum. The uniform option makes all nodes the same size, while number of points and degree scale nodes to the number of points in their cluster and number of edges respectively. The variable option sizes nodes to the mean of each cluster for a given continuous variable.
+
 # Label Source
+As described above in Node size, except the values displayed are not normalised.
+
+### Technical Notes
+Node labels are positioned by finding the maximum angle or "gap" between any two of its adjacent edges. Adjustments are made to this based on the contents of the label to prevent letters from overlapping with the node they pertain to. Other node or label overlaps are not considered for fast computation, but the force layout should intrinsically limit these occurrences.
+
 # Label Color
+The default, from background, automatically selects white or black to maximise readability. Alternatively, a uniform color may be selected using the color picker.
+
 # Label Size
+This value coincides with the actual page font size of the labels.
