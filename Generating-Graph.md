@@ -24,3 +24,6 @@ If further filter functions are required, tdaview accepts JSON serialised Mapper
     write_json(mapper_object, outfile_path, force=TRUE)
 ```
   and then navigate to this file in the Load tab.
+
+# Technical Notes
+Due to the PCA library used, Firefox can become prohibitively slow for calculating filter values. Chrome is recommended.
