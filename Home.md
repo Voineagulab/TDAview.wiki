@@ -2,7 +2,7 @@
 ## 1.0
 
 # Documentation:
-## [Generating Graph](https://github.com/WalshKieran/tdaview/wiki/Loading-Data)
+## [Generating Graph](https://github.com/WalshKieran/tdaview/wiki/Generating-Graph)
 #### Running Mapper
 #### Loading Existing Mapper Object
 ## [Formatting Nodes](https://github.com/WalshKieran/tdaview/wiki/Formatting-Nodes)
