@@ -20,4 +20,4 @@ Used to adjust the output file format. While PNG and JPEG use the WebGL canvas, 
 # Technical Notes
 Settings files may not be safe to use between versions. Undefined behaviour results from forcing invalid/unsupported mapper parameters by manually editing settings files. 
 
-Since PDF files are written from the ground up during export, slight differences in font persist.
+Since PDF files are written from the ground up during export, slight differences in font persist. Since ARC paths are used to draw nodes, readers with poor support may only display edges (for example, older version of Preview, OSX)
