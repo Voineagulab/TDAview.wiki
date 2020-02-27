@@ -1,5 +1,7 @@
-# Wiki Contents:
+# Version:
+## 1.0
 
+# Documentation:
 ## [Generating Graph](https://github.com/WalshKieran/tdaview/wiki/Loading-Data)
 #### Running Mapper
 #### Loading Existing Mapper Object
