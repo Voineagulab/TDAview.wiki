@@ -9,12 +9,12 @@
 #### Color
 #### Size
 #### Labels
-## Formatting Edges
+## [Formatting Edges](https://github.com/WalshKieran/tdaview/wiki/Formatting-Edges)
 #### Color
 #### Opacity
 #### Thickness
 #### Labels
-## Saving 
+## [Saving](https://github.com/WalshKieran/tdaview/wiki/Saving)
 #### Exporting Settings
 #### Exporting Mapper Object
 #### Saving as Image
