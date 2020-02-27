@@ -21,24 +21,32 @@ Nodes are colored by a pie chart describing the proportional representation of c
 
 The gradient picker behaves as a restricted multi-color chooser, where each step can be used to color an individual category. Note steps cannot be moved, added or removed.
 
-### Technical Notes
+# Node Size
+* Uniform - all nodes are scaled to the same size.
+* Number of points - all nodes are scaled to the number of points in their cluster
+* Degree - all nodes are scaled to their number of edges
+* Variable - all nodes are scaled to the mean of each cluster for a given _continuous_ variable
+
+All values are normalised internally between a set minimum and maximum node size.
+
+# Label Source
+* None - all node labels are hidden
+* Number of points - all node labels specify number of points in their cluster
+* Degree - all node labels specify their number of edges
+* Variable - all nodes labels specify the mean of each cluster for a given _continuous_ variable
+
+# Label Color
+* From background - automatically selects white or black to maximise readability
+* Uniform - all label colors are set using the color picker
+
+# Label Size
+This value coincides with the actual page font size of the labels.
+
+# Technical Notes
 The node renderer is implemented in WebGL using ThreeJS and designed for accurate, anti-aliased pie charts at any zoom level with low-overhead color modification. As a result, colors are stored in a single 256 bit 1D texture, with nodes storing UV coordinates to this texture. Hence, for time complexity, changing the color is O(1) but changing the variable is O(n). Since linear filtering is used for sub-pixel accuracy, increasing the size of the texture is only important for gradients with a lot of stops. 
 
 The number of categories for any given node is hardware-limited by the maximum attributes or maximum varyings available to the shader. The current approach is heavily dependant on branching and hence may be inefficient on old hardware - a separate shader could be written for continuous coloring for this reason.
 
 While the WebGL approach should support very large graphs on recent hardware, labels still utilise HTML and hence panning, zooming and dragging nodes typically requires a full style recalculation.
 
-# Node Size
-Node size is similarly normalized between a fixed minimum and maximum. The uniform option makes all nodes the same size, while number of points and degree scale nodes to the number of points in their cluster and number of edges respectively. The variable option sizes nodes to the mean of each cluster for a given continuous variable.
-
-# Label Source
-As described above in Node size, except the values displayed are not normalised.
-
-### Technical Notes
 Node labels are positioned by finding the maximum angle or "gap" between any two of its adjacent edges. Adjustments are made to this based on the contents of the label to prevent letters from overlapping with the node they pertain to. Other node or label overlaps are not considered for fast computation, but the force layout should intrinsically limit these occurrences.
-
-# Label Color
-The default, from background, automatically selects white or black to maximise readability. Alternatively, a uniform color may be selected using the color picker.
-
-# Label Size
-This value coincides with the actual page font size of the labels.
