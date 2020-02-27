@@ -5,6 +5,9 @@
 ## [Generating Graph](https://github.com/WalshKieran/tdaview/wiki/Generating-Graph)
 #### Running Mapper
 #### Loading Existing Mapper Object
+## [Navigating Graph](https://github.com/WalshKieran/tdaview/wiki/Navigating-Graph)
+#### Navigation
+#### Selection
 ## [Formatting Nodes](https://github.com/WalshKieran/tdaview/wiki/Formatting-Nodes)
 #### Color
 #### Size
