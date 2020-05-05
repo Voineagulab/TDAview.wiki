@@ -24,6 +24,5 @@ To investigate these 308 entries/months, we first try to use mapper 2D since we 
 As with all mapper 2D trials, this attempts to produce a lattice. While it is recommended data be separated into different graphs, the above nodes are colored by El Niño and scaled by CO2. By selecting individual clusters, it can be concluded time approximates a top-right to bottom-left diagonal.
 
 ### RNA-Seq Differentiation 
-
-![](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_a.PNG)
-![](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_b.PNG)
+<img height="600" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_a.PNG">
+<img height="600" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_b.PNG">
