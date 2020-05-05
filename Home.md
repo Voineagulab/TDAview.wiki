@@ -26,8 +26,8 @@ As with all mapper 2D trials, this attempts to produce a lattice. While it is re
 ### RNA-Seq Differentiation 
 <table>
   <tr>
-    <td><img height="600" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_a.PNG"></td>
-    <td><img height="600" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_b.PNG"></td>
+    <td><img height="500" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_a.PNG"></td>
+    <td><img height="500" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_b.PNG"></td>
   </tr>
   <tr>
      <td>Figure a</td>
