@@ -3,7 +3,7 @@ Use the wiki sidebar to find instructions and technical notes for different part
 
 ## Examples
 In addition to the two examples described in Walsh et al. Bioinformatics 2020, here we describe 2 more example datasets.
-You can view and download all four [example datasets](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the tdaview **examples** drop-down. Furthermore, the tdaview **load** tab contains precalculated mapper objects with the parameters described below. 
+You can view and download all four [example datasets](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the TDAview **examples** drop-down. Furthermore, the TDAview **load** tab contains precalculated mapper objects with the parameters described below. 
 
 ### Falcon Heavy Launch
 Rocket data was originally parsed from the 2018 SpaceX stream, sourced with additional analysis from [shahar603](https://github.com/shahar603/Telemetry-Data/tree/master/Falcon%20Heavy%20Demo%201). This matrix is first trivially split into [data](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Falcon%20Heavy%20Rocket%20Launch/falcondata.csv) _(velocity, velocity_x, velocity_y, acceleration)_ and [metadata](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Falcon%20Heavy%20Rocket%20Launch/falconmeta.csv) _(altitude, downrange_distance, angle, stage)_ datasets. A unique key, the _time_ since the launch in seconds, is used to link data columns and metadata rows.
