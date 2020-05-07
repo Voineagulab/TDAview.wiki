@@ -1,14 +1,13 @@
 ## Getting Started
-Use the wiki sidebar to find instructions and technical notes for different parts of the user interface. These pages loosely correspond to tdaview's actual menu headings.
+Use the wiki sidebar to find instructions and technical notes for different parts of the user interface. 
 
 ## Examples
-You can view and download all [example files](https://github.com/WalshKieran/tdaview/tree/master/examples), or edit them directly using the tdaview **examples** drop-down. Furthermore, the tdaview **load** tab contains precalculated mapper objects with the parameters described below. While these simple trials are mostly time-series, this is not a requirement for topological data analysis.
+You can view and download all [example files](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the tdaview **examples** drop-down. Furthermore, the tdaview **load** tab contains precalculated mapper objects with the parameters described below. 
 
 ### Falcon Heavy Launch
 Rocket data was originally parsed from the 2018 SpaceX stream, sourced with additional analysis from [shahar603](https://github.com/shahar603/Telemetry-Data/tree/master/Falcon%20Heavy%20Demo%201). This matrix is first trivially split into [data](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Falcon%20Heavy%20Rocket%20Launch/falcondata.csv) _(velocity, velocity_x, velocity_y, acceleration)_ and [metadata](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Falcon%20Heavy%20Rocket%20Launch/falconmeta.csv) _(altitude, downrange_distance, angle, stage)_ datasets. A unique key, the _time_ since the launch in seconds, is used to link data columns and metadata rows.
 
 To analyze these 519 entries/seconds, we attempt to use mapper 1D since we anticipate most variables exhibit simple non-increasing or non-decreasing behavior with high correlation. There are two stages and a main engine cut-off so we try interval numbers 3-10 to find a good amount of fidelity for these expected features.
-
 
 ![](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Falcon%20Heavy%20Rocket%20Launch/figure.png)
 
