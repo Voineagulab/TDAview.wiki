@@ -2,6 +2,7 @@
 Use the wiki sidebar to find instructions and technical notes for different parts of the user interface. 
 
 ## Examples
+In addition to the two examples described in Walsh et al. Bioinformatics 2020, here we describe 2 more example datasets.
 You can view and download all [example files](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the tdaview **examples** drop-down. Furthermore, the tdaview **load** tab contains precalculated mapper objects with the parameters described below. 
 
 ### Falcon Heavy Launch
@@ -22,14 +23,3 @@ To investigate these 308 entries/months, we first try to use mapper 2D since we 
 
 As with all mapper 2D trials, this attempts to produce a lattice. While it is recommended data be separated into different graphs, the above nodes are colored by El Niño and scaled by CO2. By selecting individual clusters, it can be concluded time approximates a top-right to bottom-left diagonal.
 
-### RNA-Seq Differentiation 
-<table>
-  <tr>
-    <td><img height="500" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_a.PNG"></td>
-    <td><img height="500" alt="figure a" src="https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/RNAseq%20Neuronal%20Differentiation/figure_b.PNG"></td>
-  </tr>
-  <tr>
-     <td>Figure a</td>
-     <td>Figure b</td>
-  </tr>
- </table>
