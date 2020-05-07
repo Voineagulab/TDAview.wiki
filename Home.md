@@ -2,7 +2,7 @@
 Use the wiki sidebar to find instructions and technical notes for different parts of the user interface. 
 
 ## Examples
-In addition to the two examples described in Walsh et al. Bioinformatics 2020, here we describe 2 more example datasets.
+In addition to the two examples described in Walsh et al. Bioinformatics 2020 ( 	RNAseq Neuronal Differentiation and RNAseq Prefrontal Cortex) here we describe 2 more example datasets.
 You can view and download all four [example datasets](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the TDAview **examples** drop-down. Furthermore, the TDAview **load** tab contains precalculated mapper objects with the parameters described below. 
 
 ### Falcon Heavy Launch
