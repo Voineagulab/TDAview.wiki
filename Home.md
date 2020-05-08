@@ -3,7 +3,6 @@ Use the wiki sidebar to find instructions and technical notes for different part
 
 ## Examples
 In addition to the two examples described in Walsh et al. Bioinformatics 2020 (RNAseq Neuronal Differentiation and RNAseq Prefrontal Cortex) here we describe 2 more example datasets.
-#
 The examples below are purely illustrative for the functionalities of TDAview, while the examples in Walsh et al. Bioinformatics 2020 show biologically relevant results.
 #
 You can view and download all four [example datasets](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the TDAview **examples** drop-down. Furthermore, the TDAview **load** tab contains precalculated mapper objects with the parameters described below. 
