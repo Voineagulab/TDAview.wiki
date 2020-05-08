@@ -19,7 +19,7 @@ Climate data from 1983 to 2008 compiled by [Mithilesh Kumar](https://www.kaggle.
 
 To investigate these 308 entries/months, we first try to use mapper 2D since we expect seasonal as well as annual fluctuations in our temperatures. Since our data covers twenty-five years, this gives 12x25 intervals but because tdaview only supports a single interval count, we will start at 12. Furthermore, we don't expect many features year-to-year other than various variables increasing. One feature could be 2008, often cited in global emissions targets since it saw uncharacteristically high emissions.
 
-![](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Climate%20Change/climate.pdf)
+![](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Climate%20Change/climate.png)
 
 As with all mapper 2D trials, this attempts to produce a lattice. While it is recommended data be separated into different graphs, the above nodes are colored by El Niño and scaled by CO2. By selecting individual clusters, it can be concluded time approximates a top-right to bottom-left diagonal.
 
