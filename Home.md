@@ -2,10 +2,10 @@
 Use the wiki sidebar to find instructions and technical notes for different parts of the user interface. 
 
 ## Examples
-In addition to the two examples described in Walsh et al. Bioinformatics 2020 (RNAseq Neuronal Differentiation and RNAseq Prefrontal Cortex) here we describe 2 more example datasets.
+In addition to the two examples described in Walsh et al. Bioinformatics 2020 (RNAseq Neuronal Differentiation, RNAseq Prefrontal Cortex) here we describe 2 more example datasets.
 The examples below are purely illustrative for the functionalities of TDAview, while the examples in Walsh et al. Bioinformatics 2020 show biologically relevant results.
 #
-You can view and download all four [example datasets](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the TDAview **examples** drop-down. Furthermore, the TDAview **load** tab contains precalculated mapper objects with the parameters described below. 
+You can view and download all four [example datasets](https://github.com/WalshKieran/tdaview/tree/master/examples), or import them directly using the TDAview **examples** drop-down. Furthermore, the TDAview **load** tab contains precalculated mapper objects for the RNAseq Neuronal Differentiation and RNAseq Prefrontal Cortex with the parameters described in Walsh et al. 2020. For the Climate Change and Falcon heavy Launch data sets we illustrate varying some of the Mapper parameters. 
 # 
 ### Climate Change
 Climate data from 1983 to 2008 compiled by [Mithilesh Kumar](https://www.kaggle.com/econdata/climate-change). A main feature of this data-set is its inclusion of various greenhouse gas levels alongside global temperature. We include in the [data](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Climate%20Change/climatedata.csv) file _(Year, Month, Temp)_, so each data point has two temporal coordinates (Year and Month), as well as a third coordinate (Temp). The [metadata](https://raw.githubusercontent.com/WalshKieran/tdaview/master/examples/Climate%20Change/climatemeta.csv) file contains all our candidate contributors to global warming _(MEI, CO2, CH4, N2O, CFC.11, CFC.12, TSI, Aerosols)_. The data-point IDs are defined by the combination of year and month.
